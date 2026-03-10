@@ -157,3 +157,11 @@ input {
   font-size: 18px;
   font-weight: 600;
 }
+
+/* Mobil cihazlar için açılış ekranı düzeltmesi */
+@media (max-width: 768px) {
+  .splash-screen {
+    background-size: contain;
+    background-color: #030714;
+  }
+}
