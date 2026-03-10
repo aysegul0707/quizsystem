@@ -158,10 +158,11 @@ input {
   font-weight: 600;
 }
 
-/* Mobil cihazlar için açılış ekranı düzeltmesi */
+/* Mobil cihazlar için özel dikey açılış görseli */
 @media (max-width: 768px) {
   .splash-screen {
-    background-size: contain;
-    background-color: #030714;
+    background-image: url('./bg-mobile.png'); /* Mobil görselin adı */
+    background-size: cover; /* Ekrana tam oturması için tekrar cover yapıyoruz */
+    background-position: center;
   }
 }
